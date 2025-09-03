@@ -1,6 +1,5 @@
 #Guacamole
 ## Ingredients
-*avacado
-*lime
-*salt
-### Instructions
+*avacado (1.35)
+*lime (0.64)
+*salt (2)
